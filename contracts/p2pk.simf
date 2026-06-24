@@ -1,0 +1,18 @@
+/*
+ * PAY TO PUBLIC KEY (P2PK)
+ *
+ * The coins move only when the holder of a given public key produces a valid
+ * Schnorr signature over the spending transaction (BIP-340).
+ *
+ * - param::PUBLIC_KEY is fixed at compile time (substituted by simc arguments).
+ * - witness::SIGNATURE is provided at spend time.
+ *
+ * Testnet default: Alice's key (1 * G).
+ * See .env.example for the matching private key.
+ */
+fn main() {
+    let pubkey: Pubkey = param::PUBLIC_KEY;
+    let signature: Signature = witness::SIGNATURE;
+    let sighash: u256 = jet::sig_all_hash();
+    jet::bip_0340_verify((pubkey, sighash), signature);
+}

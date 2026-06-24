@@ -1,0 +1,6 @@
+.env
+*.swp
+.DS_Store
+.toolchain-src/
+artifacts/*
+!artifacts/.gitkeep

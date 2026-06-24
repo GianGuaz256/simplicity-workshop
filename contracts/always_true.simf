@@ -1,0 +1,11 @@
+/*
+ * ALWAYS TRUE
+ *
+ * Minimal SimplicityHL program: always succeeds.
+ * Useful for learning compilation, CMR, and static cost analysis.
+ *
+ * Compiled program is the Simplicity `unit` combinator (base64: JA==).
+ */
+fn main() {
+    ()
+}
